@@ -7,7 +7,7 @@ Stores the reference to the dataset after a query is executed successfully by qu
 Methods
 ## courses()
 Constructor method
-## add_course ($code,$name,$department,$description)
+## add_course ($code,$name,$department,$description,$year,$semester)
 This function is to add or insert information into the database. Four fields are required, thus, the code, name, department and description. 
 
 
