@@ -1,0 +1,3 @@
+User Manual - To Search a Course
+     To search for a course, just click on the search bar at the top right corner of the screen. Begin typing either a part of the name of the course you are searching for, the course code, the semester the course is being taken or the year. You may also choose to type the department belongs to for the course. Please note that combining text from any two or more of these categories may not return the desired result. Courses that have the typed text in the search input box in any part of the above mentioned details will immediately appear in the search results.
+The search results keep dwindling as more text is added in the search box as courses that do not belong in the results are reduced.
