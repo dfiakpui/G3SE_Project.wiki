@@ -1,3 +1,3 @@
-To add a book that is associated with a particular course, click on the add book tab after adding a course. Type in the name of the book, the author and the bar-code of the book in the appropriate fields. You can optionally add any additional information related to the book such as it's citation or a short description of it's content in the other details field.
+User Manual - To add a book that is associated with a particular course, click on the add book tab after adding a course. Type in the name of the book, the author and the bar-code of the book in the appropriate fields. You can optionally add any additional information related to the book such as it's citation or a short description of it's content in the other details field.
 
 After all the necessary details are entered, click the submit button and the book will be added in association to the course that was just added.
