@@ -1,4 +1,4 @@
-User manual in adding a course
+User manual in adding a faculty
 
 1.Upon opening the course repository, you add a faculty member by simply,
 2. click on the add course button beside the search bar upon which,
