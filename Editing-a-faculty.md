@@ -1,0 +1,1 @@
+Click the edit button to edit the faculty of a course by inputting the faculty id.This will display a form which can be used to edit the necessary fields. When the necessary fields have been filled, click the update button to update the changes.
